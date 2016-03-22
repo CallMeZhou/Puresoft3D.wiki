@@ -250,7 +250,8 @@ if(!processVertices(vaoObj->getVBOs(), m_vertOutput, . . .))
 }
 
 // cull back-face
-if((m_behavior & BEHAVIOR_FACE_CULLING) && isBackFace(m_vertOutput[0].position, m_vertOutput[1].position, m_vertOutput[2].position))
+if((m_behavior & BEHAVIOR_FACE_CULLING) 
+    && isBackFace(m_vertOutput[0].position, m_vertOutput[1].position, m_vertOutput[2].position))
 {
 	continue;
 }
@@ -284,3 +285,9 @@ bool PuresoftPipeline::isBackFace(float* vert0, float* vert1, float* vert2)
   
 ###RASTERISATION  
 Suppose we have a ‘sitting’ triangle like the below left picture (by ‘sitting’ I mean flat top/bottom), then rasterization is done in this way:  
+![](https://bxxlqa.dm2302.livefilestore.com/y3mC6OXwFGqIp193Ff2p_SMEKtN_lfz0VfGnjm0vG35ByuBvSRS1Mz47qmj0wQS8JbXyUW_Mp6EH0SrKcUdWgHHRA8i1RF3RnALqZtdzpTHqNaeqgxF8OTuLI5e_hsrKmzyxXgwfK3MZxyaGkHBKt-Z9g/image008.png?download&psid=1)
+![](https://bxxlqa.dm2302.livefilestore.com/y3mbP_beRhIkY52y9OpEWt8enulHZ2VcBBPhj8CQqCKJ8kaDTuT2NnS57M5nyEJIVEscWq-In_XHpHTkXHDGt_tZddbQyVAGgcvhpKlAD6EtCEpsNK3ItyGJyh5By9qJ2_Ee9noRE9hCBnmL5rBEWO5rg/image009.png?download&psid=1)  
+1. Input three vertices a, b, and c in screen space.
+2. Translate their coordinates from [-1, 1] to [0, image-width/height].
+3. Find Y_min and Y_max among the three Y coordinates.
+4. Find two line equations E_1 to E_2 for edge ab and ac.
