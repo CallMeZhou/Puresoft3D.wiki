@@ -98,7 +98,7 @@ Besides the core module, there are some other classes exposed to the client prog
 ? *These three base classes are interface classes for the client programme to implement.*  
   
 ###A CLOSER LOOK AT THE DEMO  
-![]()  
+![](https://bxxlqa.dm2302.livefilestore.com/y3mmraR-dFl5dlhEjps9XzABkKlRKLwoAx7Mr9mY_vyFwxefVt9-m5bO3nhzg3_T0roih83bkrBd-x1ZDQWispB85-PR2Z67yX226HHgc-_6vq9PntQ7O47SQQsngA38bHOY-fBuHLaVIkacpe6qMkTBA/image002.jpg?download&psid=1)  
 This is the last stop before entering the software pipeline. I will briefly analyse a demonstration programme, through which I am sure that you will understand the APIs easily and quickly.  
   
 The ‘earth’ demo is called ‘test’ in the VS solution. 70% of the code interacting with the APIs is in the ‘main()’ function, so you can start from there. The following sequence tables summaries the main steps about how the demo calls the APIs.  
@@ -287,7 +287,7 @@ bool PuresoftPipeline::isBackFace(float* vert0, float* vert1, float* vert2)
 Suppose we have a ‘sitting’ triangle like the below left picture (by ‘sitting’ I mean flat top/bottom), then rasterization is done in this way:  
 ![](https://bxxlqa.dm2302.livefilestore.com/y3mC6OXwFGqIp193Ff2p_SMEKtN_lfz0VfGnjm0vG35ByuBvSRS1Mz47qmj0wQS8JbXyUW_Mp6EH0SrKcUdWgHHRA8i1RF3RnALqZtdzpTHqNaeqgxF8OTuLI5e_hsrKmzyxXgwfK3MZxyaGkHBKt-Z9g/image008.png?download&psid=1)
 ![](https://bxxlqa.dm2302.livefilestore.com/y3mbP_beRhIkY52y9OpEWt8enulHZ2VcBBPhj8CQqCKJ8kaDTuT2NnS57M5nyEJIVEscWq-In_XHpHTkXHDGt_tZddbQyVAGgcvhpKlAD6EtCEpsNK3ItyGJyh5By9qJ2_Ee9noRE9hCBnmL5rBEWO5rg/image009.png?download&psid=1)  
-1. Input three vertices a, b, and c in screen space.
-2. Translate their coordinates from [-1, 1] to [0, image-width/height].
-3. Find Y_min and Y_max among the three Y coordinates.
+1. Input three vertices a, b, and c in screen space.  
+2. Translate their coordinates from [-1, 1] to [0, image-width/height].  
+3. Find Y_min and Y_max among the three Y coordinates.  
 4. Find two line equations E_1 to E_2 for edge ab and ac.
