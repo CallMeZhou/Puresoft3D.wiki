@@ -83,3 +83,24 @@ Puresoft3D’s APIs are 10 classes, and their public member functions. 90% of th
   
 Besides the core module, there are some other classes exposed to the client programme as part of the API. The following table listed all the classes as APIs.  
   
+| Category             | Class Purpose                    |                                                                                                                 |
+|----------------------|----------------------------------|-----------------------------------------------------------------------------------------------------------------|
+| Core module class    | PuresoftPipeline                 | Core module. Implements all draw-call related APIs.                                                             |
+| Other public classes | PuresoftVBO                      | Data buffer for vertex attributes. Represents OpenGL’s VBO.                                                     |
+|                      | PuresoftVAO                      | Collection of a bunch of PuresoftVBOs. Represents OpenGL’s VAO.                                                 |
+|                      | PuresoftFBO                      | Frame buffer. In Puresoft3D, frame buffer is used as render target as well as texture. Similar to OpenGL’s FBO. |
+|                      | PuresoftVertexProcessor ?        | Vertex processor base class. Similar to OpenGL’s vertex shader.                                                 |
+|                      | PuresoftInterpolationProcessor ? | Interpolation processor base class. We will talk about its details later.                                       |
+|                      | FragmentProcessorOutput          | Interface that receives output from fragment processor.                                                         |
+|                      | PuresoftFragmentProcessor ?      | Fragment processor base class. Similar to OpenGL’s fragment shader.                                             |
+|                      | PuresoftDDrawRenderer            | An out of box blitter class using DirectDRAW to accelerate.                                                     |
+|                      | PuresoftDefaultPictureLoader     | Helper class to facilitate texture loading. It uses Gdiplus.                                                    |
+? *These three base classes are interface classes for the client programme to implement.*  
+  
+###A CLOSER LOOK AT THE DEMO  
+This is the last stop before entering the software pipeline. I will briefly analyse a demonstration programme, through which I am sure that you will understand the APIs easily and quickly.  
+  
+The ‘earth’ demo is called ‘test’ in the VS solution. 70% of the code interacting with the APIs is in the ‘main()’ function, so you can start from there. The following sequence tables summaries the main steps about how the demo calls the APIs.  
+  
+*(The code snippet in the table below is simplified. For a complete version, you can open the source code.)*  
+  
