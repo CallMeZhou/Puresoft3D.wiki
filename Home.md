@@ -98,9 +98,189 @@ Besides the core module, there are some other classes exposed to the client prog
 ? *These three base classes are interface classes for the client programme to implement.*  
   
 ###A CLOSER LOOK AT THE DEMO  
+![]()  
 This is the last stop before entering the software pipeline. I will briefly analyse a demonstration programme, through which I am sure that you will understand the APIs easily and quickly.  
   
 The ‘earth’ demo is called ‘test’ in the VS solution. 70% of the code interacting with the APIs is in the ‘main()’ function, so you can start from there. The following sequence tables summaries the main steps about how the demo calls the APIs.  
   
 *(The code snippet in the table below is simplified. For a complete version, you can open the source code.)*  
   
+```CPP
+/*
+Create and initialize the DirectDraw based blitter, and use it to initialize the core module.
+The core module only needs 3 things to start working, they are:
+1.	The handle of the window where your scene will be drawn.
+2.	The width and height of the area on the window will be drawn.
+3.	The blitter the core module will use to transfer the content in frame buffer onto screen.
+*/
+PuresoftRenderer* ddrawRender = new PuresoftDDrawRenderer;
+
+try
+{
+	ddrawRender->startup((uintptr_t)hWnd, W, H);
+}
+catch(...)
+{
+	MessageBoxW(hWnd, L"Failed to initialize DDraw device…", L"…", MB_OK);
+	ddrawRender = NULL;
+}
+
+PuresoftPipeline pipeline((uintptr_t)hWnd, W, H, ddrawRender);
+
+/*
+Prepare the scene, including loading meshes, textures, and creating processor programme instances.
+For this step, the real code is wrapped in the class SceneObject, and its derives.
+We will show them in the next table.
+*/
+SceneObject root(pipeline, NULL);
+Earth earth(pipeline, &root);
+Cloud cloud(pipeline, &root);
+Moon moon(pipeline, &root);
+Skybox skybox(pipeline, &root);
+
+/*
+Preparation for drawing shadow map include:
+Creating view and projection matrices for the light source’s viewpoint.
+Creating a texture as the shadow map.
+Creating dedicated processors for shadow map drawing.
+(Please ignore the mcemaths_xxx functions for now as they are not important at this moment)
+*/
+mat4 light1View, light1Proj, light1pv, light1pvb;
+mcemaths_make_proj_perspective(light1Proj, 0.1f, 10.0f, (float)SHDW_W / SHDW_H, 2*PI*(30.0f/360.0f));
+mcemaths_make_view_traditional(light1View, lightPos, vec4(), vec4(0, 1.0f, 0, 0));
+mcemaths_transform_m4m4(light1pv, light1Proj, light1View);
+mcemaths_transform_m4m4(light1pvb, bias, light1pv);
+PURESOFTIMGBUFF32 shadowBuffer;
+shadowBuffer.width = SHDW_W;
+shadowBuffer.height = SHDW_H;
+shadowBuffer.elemLen = 4; // 1 float
+shadowBuffer.scanline = SHDW_W * 4;
+shadowBuffer.pixels = NULL;
+int texShadow = pipeline.createTexture(&shadowBuffer);
+
+SceneObject::m_defaultShadowProgramme = pipeline.createProgramme(
+	pipeline.addProcessor(new VertexProcesserDEF05), 
+	pipeline.addProcessor(new InterpolationProcessorDEF05), 
+	pipeline.addProcessor(new FragmentProcessorDEF05));
+
+/*
+The rendering loop begins here.
+Firstly, let the scene objects calculate their model space to world space transform matrices.
+*/
+while (true)
+{
+	// update objects' positions
+	root.update((float)highTimer.span() / 1000.0f, rootTransform);
+
+/*
+Secondly, draw shadow map.
+Apply view and projection matrices representing the light source’s viewpoint, and then issue draw-call.
+*/
+	// create shadow map
+	pipeline.setUniform(0, light1Proj, sizeof(light1Proj.elem));
+	pipeline.setUniform(1, light1View, sizeof(light1View.elem));
+	pipeline.setUniform(3, light1pv, sizeof(light1pv.elem));
+	pipeline.setDepth(texShadow);
+	pipeline.clearDepth();
+	pipeline.setViewport(SHDW_W, SHDW_H);
+	SceneObject::m_useShadowProgramme = true;
+
+	earth.draw(pipeline);
+	cloud.draw(pipeline);
+	moon.draw(pipeline);
+
+/*
+Thirdly, draw real scene.
+Apply view and projection matrices representing the observer’s viewpoint, and then issue the second draw-call.
+There is one more important step here. Do you see the last statement in the rendering loop? It calls the 
+swapBuffers() function to show the scene content created by the above steps onto screen. This function swaps 
+the front and back buffers, wait for the blitter to finish the previous blitting and give it the front buffer 
+for the next blitting. While the new blitting starts off, the function returns immediately so that the next scene 
+drawing can run simultaneously.
+*/
+	// draw scene
+	pipeline.setUniform(0, proj, sizeof(proj.elem));
+	pipeline.setUniform(1, view, sizeof(view.elem));
+	pipeline.setUniform(3, proj_view, sizeof(proj_view.elem));
+	pipeline.setDepth();
+	pipeline.clearDepth();
+	pipeline.setViewport(W, H);
+	SceneObject::m_useShadowProgramme = false;
+	SceneObject::m_shadowMaps[0] = texShadow;
+	mcemaths_mat4cpy(SceneObject::m_shadowPVs[0], light1pvb);
+
+	skybox.draw(pipeline);
+	earth.draw(pipeline);
+	cloud.draw(pipeline);
+	moon.draw(pipeline);
+
+	pipeline.swapBuffers();
+}
+```
+  
+One last thing we have not mentioned yet is the processor programme (similar to shaders in OpenGL). There are 3 types of them, and they are listed below.  
+  
+|Processor programme     | Input                          | Output                                         | Purpose                                                                        |
+|------------------------|--------------------------------|------------------------------------------------|--------------------------------------------------------------------------------|
+|Vertex Processor VBOs   | Vertex in clip space           |                                                | Similar to GPU’s vertex shader                                                 |
+|                        | Vertex attributes              |                                                |                                                                                |
+|Interpolation Processor | Vertex in clip space           | Interpolated depth and vertex attributes       | Complete interpolation by applying interpolation factors to vertex attributes  |
+|                        | Vertex attributes              |                                                |                                                                                |
+|                        | Interpolation factors          |                                                |                                                                                |
+|Fragment Processor      | Interpolated vertex attributes | Fragment colour (or other user-defined output) | Similar to GPU’s fragment shader                                               |
+  
+More details about how to write Puresoft3D processor programme can be found in API readme document.  
+  
+###THE PIPELINE  
+I will just analyse some key parts of this software graphics pipeline in this section and leave other trivial things for you to read the source code on demand.  
+  
+####POLYGON CLIPPING AND BACK FACE CULLING  
+It is a shame. Puresoft3D does not have a polygon clipper.  I did not realize I do need a polygon clipper until, days ago, I implemented camera-moving in a demo programme. When camera got very close to a silly small sphere, the damn ball suddenly became a huge monster like a transformer. I spent quite a lot of time on investigating the issue, finally I figured out that, when one or more vertices moves to ‘the back’ of the top point of the projection frustum, the projection matrix, together with the perspective division, would probably make wrong calculation result. If a triangle stands across that top point, after projection, parts of it would still be inside the frustum. But due to the wrong projection position(s) of its out-side-of-frustum vertex(ices), the triangle part standing inside the frustum would be in wrong shape. So only the depth removal mechanism cannot save me from such case, I do need a polygon clipper.  
+  
+It is too late for me to implement it prior to the planned publish date of this project, so I have to put this function in the wish list. In the current code, I just simply throw a triangle away as long as one of its three vertices is found outside the frustum. In most scene where triangles are usually tiny, this approach seems suffice. Yet I know that if I move camera towards a giant triangle, the triangle will disappear at wrong time.  
+  
+The poor ‘clipping’ code currently used is like below.  
+  
+```CPP
+// vertex transformation
+if(!processVertices(vaoObj->getVBOs(), m_vertOutput, . . .))
+{
+	// done with all vertices
+	break;
+}
+
+// cull back-face
+if((m_behavior & BEHAVIOR_FACE_CULLING) && isBackFace(m_vertOutput[0].position, m_vertOutput[1].position, m_vertOutput[2].position))
+{
+	continue;
+}
+
+// an arbitrary polygon clipper 
+if(m_vertOutput[0].position[2] < -1.0f || m_vertOutput[0].position[2] > 1.0f)
+	continue;
+if(m_vertOutput[1].position[2] < -1.0f || m_vertOutput[1].position[2] > 1.0f)
+	continue;
+if(m_vertOutput[2].position[2] < -1.0f || m_vertOutput[2].position[2] > 1.0f)
+	continue;
+```
+  
+I know checking z toward (-1, 1) makes it even more silly, because the check should better happen before perspective division, right? But just leave it here until I implement real clipper some day. Checking z towards (-w, w) prior to perspective division will not make it less silly I guess.  
+  
+Well, the following is my back face detection code. Not optimised but intuitive.  
+  
+```CPP
+bool PuresoftPipeline::isBackFace(float* vert0, float* vert1, float* vert2)
+{
+	// determine back face in naive way :-(
+	__declspec(align(16)) float vec0[4], vec1[4], cross[4], test[4] = {0, 0, 1.0f, 0};
+	mcemaths_sub_3_4(vec0, vert1, vert0);
+	mcemaths_sub_3_4(vec1, vert2, vert1);
+	mcemaths_cross_3(cross, vec0, vec1);
+	mcemaths_norm_3_4(cross);
+	return (mcemaths_dot_3_4(test, cross) < 0);
+}
+```
+*(I have not yet explained the mcemath_XXX functions, please guess their purpose by the names)*  
+  
+###RASTERISATION  
+Suppose we have a ‘sitting’ triangle like the below left picture (by ‘sitting’ I mean flat top/bottom), then rasterization is done in this way:  
