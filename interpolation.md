@@ -149,4 +149,8 @@ current->texcoord += step->texcoord * stepCount;
 ```
   
   
+[RETURN TO PIPELINE](https://github.com/CallMeZhou/Puresoft3D/wiki/pipeline)  
+  
+  
+[RETURN TO LETS-SET-OFF](https://github.com/CallMeZhou/Puresoft3D/wiki/letssetoff)  
 [RETURN TO INDEX](https://github.com/CallMeZhou/Puresoft3D/wiki)
