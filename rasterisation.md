@@ -14,3 +14,6 @@ In this way, the input triangle is converted to a bunch of scanlines. Specially,
 
 There is one last problem that I am not quite sure. That is how I should rasterise a sub-triangle that all of its vertices are in a line, or at one point? Currently I just ignore such triangles but I found out that it does not work well for slim meshes. Such as a bunch of pencils in a penholder as in the following picture.  
 ![](https://bxxlqa.dm2302.livefilestore.com/y3mpR-SlV-D7IvoQNl4fabBCBctcO4VGWJZJUnsfCkrukjhlz0gKJ6UFKxIcPXSv4LviE31hjPr-MjmlPmJCo18YDYi0co7GpYvWDYwrL3TFymvdb21wY-h5IH5tAjiUnSDAEL1xjgHSuowEDDsXEg4FA/image025.png?download&psid=1)  
+  
+  
+[RETURN TO INDEX](https://github.com/CallMeZhou/Puresoft3D/wiki)
