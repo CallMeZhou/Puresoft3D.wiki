@@ -16,4 +16,8 @@ There is one last problem that I am not quite sure. That is how I should rasteri
 ![](https://bxxlqa.dm2302.livefilestore.com/y3mpR-SlV-D7IvoQNl4fabBCBctcO4VGWJZJUnsfCkrukjhlz0gKJ6UFKxIcPXSv4LviE31hjPr-MjmlPmJCo18YDYi0co7GpYvWDYwrL3TFymvdb21wY-h5IH5tAjiUnSDAEL1xjgHSuowEDDsXEg4FA/image025.png?download&psid=1)  
   
   
+[RETURN TO PIPELINE](https://github.com/CallMeZhou/Puresoft3D/wiki/pipeline)  
+  
+  
+[RETURN TO LETS-SET-OFF](https://github.com/CallMeZhou/Puresoft3D/wiki/letssetoff)  
 [RETURN TO INDEX](https://github.com/CallMeZhou/Puresoft3D/wiki)
