@@ -46,3 +46,6 @@ bool PuresoftPipeline::isBackFace(float* vert0, float* vert1, float* vert2)
 }
 ```
 *(I have not yet explained the mcemath_XXX functions, please guess their purpose by the names)*  
+  
+  
+[RETURN TO INDEX](https://github.com/CallMeZhou/Puresoft3D/wiki)
