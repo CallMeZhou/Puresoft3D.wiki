@@ -10,4 +10,4 @@ After the APIs, you could open the demonstration programme and confirm your unde
 The last thing to do in your journey is to go into the core module. I would suggest you ignore all other APIs and directly enter PuresoftPipeline::drawVAO() where the draw-call starts. For more details about the complete procedure of a draw-call, please go on reading.  
   
   
-[RETURN TO INDEX](https://github.com/CallMeZhou/Puresoft3D/wiki/index)
+[RETURN TO INDEX](https://github.com/CallMeZhou/Puresoft3D/wiki)
