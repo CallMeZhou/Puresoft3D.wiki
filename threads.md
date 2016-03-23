@@ -88,4 +88,4 @@ I tested several scenes and found out that this work mode does benefits for the 
 [RETURN TO INDEX](https://github.com/CallMeZhou/Puresoft3D/wiki)
   
   
-*You have reached the last page of this WIKI. Got something to say to me? Free free to write to me at: [chzhoubj@cn.ibm.com](mailto:chzhoubj@cn.ibm.com), or at [agedboy@sina.com](agedboy@sina.com)*
+*You have reached the last page of this WIKI. Got something to say to me? Free free to write to me at: [chzhoubj@cn.ibm.com](mailto:chzhoubj@cn.ibm.com), or [agedboy@sina.com](agedboy@sina.com)*
