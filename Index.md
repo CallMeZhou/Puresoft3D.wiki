@@ -1,18 +1,5 @@
-#WHAT IS IT
-#WHY DO IT
-#WHERE TO START
-#LET'S SET OFF
-##THE OVERVIEW DIAGRAM
-###INTERPOLATION PROCESSOR
-###THREAD MODEL
-##THE APIs
-##A CLOSER LOOK AT THE DEMO
-##THE PIPELINE
-###POLYGEN CLIPPING & BACK FACE CULLING
-###RASTERIZATION
-###INTERPOLATION
-####THE FUNDAMENTAL METHOD
-####PERSTECTIVE CORRECTION
-####INTERPOLATION PROCESSOR
-###VERTEX THREAD & FRAGMENT THREAD
-#WHAT IS NEXT
+[WHAT IS IT](https://github.com/CallMeZhou/Puresoft3D/wiki/whatisit)  
+[WHY DO IT](https://github.com/CallMeZhou/Puresoft3D/wiki/whydoit)  
+[WHERE TO START](https://github.com/CallMeZhou/Puresoft3D/wiki/wheretostart)  
+[LET'S SET OFF](https://github.com/CallMeZhou/Puresoft3D/wiki/letssetoff)  
+[WHAT IS NEXT](https://github.com/CallMeZhou/Puresoft3D/wiki/whatsnext)  
