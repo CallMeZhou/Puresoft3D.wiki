@@ -107,11 +107,12 @@ The ‘earth’ demo is called ‘test’ in the VS solution. 70% of the code in
   
 ```CPP
 /*
-Create and initialize the DirectDraw based blitter, and use it to initialize the core module.
-The core module only needs 3 things to start working, they are:
+Create and initialize the DirectDraw based blitter, and use it to initialize the core 
+module. The core module only needs 3 things to start working, they are:
 1.	The handle of the window where your scene will be drawn.
 2.	The width and height of the area on the window will be drawn.
-3.	The blitter the core module will use to transfer the content in frame buffer onto screen.
+3.	The blitter the core module will use to transfer the content in frame buffer 
+        onto screen.
 */
 PuresoftRenderer* ddrawRender = new PuresoftDDrawRenderer;
 
@@ -128,8 +129,8 @@ catch(...)
 PuresoftPipeline pipeline((uintptr_t)hWnd, W, H, ddrawRender);
 
 /*
-Prepare the scene, including loading meshes, textures, and creating processor programme instances.
-For this step, the real code is wrapped in the class SceneObject, and its derives.
+Prepare the scene, including loading meshes, textures, and creating processor programme 
+instances. For this step, the real code is wrapped in the class SceneObject, and its derives.
 We will show them in the next table.
 */
 SceneObject root(pipeline, NULL);
@@ -165,7 +166,8 @@ SceneObject::m_defaultShadowProgramme = pipeline.createProgramme(
 
 /*
 The rendering loop begins here.
-Firstly, let the scene objects calculate their model space to world space transform matrices.
+Firstly, let the scene objects calculate their model space to world space transform 
+matrices.
 */
 while (true)
 {
@@ -174,7 +176,8 @@ while (true)
 
 /*
 Secondly, draw shadow map.
-Apply view and projection matrices representing the light source’s viewpoint, and then issue draw-call.
+Apply view and projection matrices representing the light source’s viewpoint, and 
+then issue draw-call.
 */
 	// create shadow map
 	pipeline.setUniform(0, light1Proj, sizeof(light1Proj.elem));
@@ -191,11 +194,14 @@ Apply view and projection matrices representing the light source’s viewpoint, 
 
 /*
 Thirdly, draw real scene.
-Apply view and projection matrices representing the observer’s viewpoint, and then issue the second draw-call.
-There is one more important step here. Do you see the last statement in the rendering loop? It calls the 
-swapBuffers() function to show the scene content created by the above steps onto screen. This function swaps 
-the front and back buffers, wait for the blitter to finish the previous blitting and give it the front buffer 
-for the next blitting. While the new blitting starts off, the function returns immediately so that the next scene 
+Apply view and projection matrices representing the observer’s viewpoint, and then 
+issue the second draw-call.
+
+There is one more important step here. Do you see the last statement in the rendering 
+loop? It calls the swapBuffers() function to show the scene content created by the above 
+steps onto screen. This function swaps the front and back buffers, wait for the blitter 
+to finish the previous blitting and give it the front buffer for the next blitting. 
+While the new blitting starts off, the function returns immediately so that the next scene 
 drawing can run simultaneously.
 */
 	// draw scene
