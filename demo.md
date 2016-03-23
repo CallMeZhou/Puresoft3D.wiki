@@ -1,5 +1,5 @@
 ###A CLOSER LOOK AT THE DEMO  
-![](https://bxxlqa.dm2302.livefilestore.com/y3mmraR-dFl5dlhEjps9XzABkKlRKLwoAx7Mr9mY_vyFwxefVt9-m5bO3nhzg3_T0roih83bkrBd-x1ZDQWispB85-PR2Z67yX226HHgc-_6vq9PntQ7O47SQQsngA38bHOY-fBuHLaVIkacpe6qMkTBA/image002.jpg?download&psid=1)  
+![](https://bxxlqa.dm2302.livefilestore.com/y3mcpw2_UIxWeudkVt4r7BBNNUFElStJxG-bR5SNoUQc8NMkERyOitJ0r6VLYk52XZh_ZgdxoEseLDiWvobAbYZdlPVWB-RROIxxuh8w1LK4lwLFWJjQj9QB2JsKxLHb4l8ba91_dF02XbXKWWpdfi9VA/image006.png?download&psid=1)  
 This is the last stop before entering the software pipeline. I will briefly analyse a demonstration programme, through which I am sure that you will understand the APIs easily and quickly.  
   
 The ‘earth’ demo is called ‘test’ in the VS solution. 70% of the code interacting with the APIs is in the ‘main()’ function, so you can start from there. The following sequence tables summaries the main steps about how the demo calls the APIs.  
@@ -139,4 +139,5 @@ One last thing we have not mentioned yet is the processor programme (similar to 
 More details about how to write Puresoft3D processor programme can be found in API readme document.  
   
   
+[RETURN TO LETS-SET-OFF](https://github.com/CallMeZhou/Puresoft3D/wiki/letssetoff)  
 [RETURN TO INDEX](https://github.com/CallMeZhou/Puresoft3D/wiki)
