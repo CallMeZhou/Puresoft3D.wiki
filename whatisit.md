@@ -42,4 +42,4 @@ Here is a list of features that Puresoft3D implements or is able to implement. â
 ??? *Not quite feasible on CPU as the throughput of the main memory is too low.*  
   
   
-[RETURN TO INDEX](https://github.com/CallMeZhou/Puresoft3D/wiki/index)
+[RETURN TO INDEX](https://github.com/CallMeZhou/Puresoft3D/wiki)
