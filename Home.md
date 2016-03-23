@@ -327,7 +327,8 @@ It can be proved that, for points on edges of a triangle, the vertex that is not
 ![](https://bxxlqa.dm2302.livefilestore.com/y3mVqoO2ZAerkVQ6W6gYy5Nm0FE_uEAZQ3XGAoQiuaKmJWDHquhSsbg_tDTs6WdiXH4tFATzOjsHD2Dhmf3NCCJ_kDHzosf3VAw5GjzXG1gHf8z_BCwVRmsgqaIKBr6ir7YmpfUu9xkzN98S4MkaToBNQ/image056.png?download&psid=1)    =>    ![](https://bxxlqa.dm2302.livefilestore.com/y3miy_72ic3aVws0KUrzYyeICnsTkTh3bGjfSalxS5GbOhvGPmvFCvM1mt-MJO9myL50qBMSr0d6hZC7vx7Kb_cRosvuO4EE0RqC81ObfroOFY8cc5JAwKDSVbm47J46GGJ157RvCAj9TfUSJ_M5dXJbw/image058.png?download&psid=1)  
 The following code snippet represents the above simplified calculation.  
 ```CPP
-void PuresoftInterpolater::lineSegmentlinearInterpolate(const float* verts, int vert1, int vert2, float x,  float y, float* contributes)
+void PuresoftInterpolater::lineSegmentlinearInterpolate(const float* verts, int vert1, 
+int vert2, float x,  float y, float* contributes)
 {
 	const __POINT& p1 = *(((const __POINT*)verts) + vert1);
 	const __POINT& p2 = *(((const __POINT*)verts) + vert2);
@@ -402,12 +403,15 @@ const MYDATA* input0 = (const MYDATA*)vertexUserData[0];
 const MYDATA* input1 = (const MYDATA*)vertexUserData[1];
 const MYDATA* input2 = (const MYDATA*)vertexUserData[2];
 MYDATA* output = (MYDATA*)interpolatedUserData;
-Output->normal = input0->normal * correctedContributes[0] + input1->normal * correctedContributes[1] + 
+Output->normal = input0->normal * correctedContributes[0] + 
+                 input1->normal * correctedContributes[1] + 
                  input2->normal * correctedContributes[2];
-Output->texcoord = input0->texcoord * correctedContributes[0] + input1->texcoord * correctedContributes[1] + 
+Output->texcoord = input0->texcoord * correctedContributes[0] + 
+                   input1->texcoord * correctedContributes[1] + 
                    input2->texcoord * correctedContributes[2];
 */
-	virtual void interpolateByContributes(void* interpolatedUserData, const void** vertexUserData, 
+	virtual void interpolateByContributes(void* interpolatedUserData, 
+                                              const void** vertexUserData, 
 	                                      const float* correctedContributes) const = 0;
 
 /*
@@ -420,32 +424,35 @@ const MYDATA* end = (const MYDATA*)interpolatedUserDataEnd;
 step->normal = (end->normal – start->normal) / stepCount;
 step->texcoord = (end->texcoord – start->texcoord) / stepCount;
 */
-	virtual void calcStep(void* interpolatedUserDataStep, const void* interpolatedUserDataStart, 
+	virtual void calcStep(void* interpolatedUserDataStep, 
+                              const void* interpolatedUserDataStart, 
 	                      const void* interpolatedUserDataEnd, int stepCount) const = 0;
 
 /*
-The framework will call this function to complete interpolation for user data block. The interpolation 
-processor should do the following calculation.
+The framework will call this function to complete interpolation for user data block. 
+The interpolation processor should do the following calculation.
 
 MYDATA* output = (MYDATA*)interpolatedUserData;
 const MYDATA* input = (const MYDATA*)interpolatedUserDataStart;
 output->normal = input->normal * correctionFactor2;
 output->texcoord = input->texcoord * correctionFactor2;
 */
-	virtual void correctInterpolation(void* interpolatedUserData, const void* interpolatedUserDataStart, 
+	virtual void correctInterpolation(void* interpolatedUserData, 
+                                          const void* interpolatedUserDataStart, 
 	                                  float correctionFactor2) const = 0;
 
 /*
-The framework will call this function to accumulate the step user data block to the current user data block. 
-The interpolation processor should do the following calculation.
+The framework will call this function to accumulate the step user data block to the current 
+user data block. The interpolation processor should do the following calculation.
 
 MYDATA* current = (MYDATA*)interpolatedUserDataStart;
 const MYDATA* step = (const MYDATA*)interpolatedUserDataStep;
 current->normal += step->normal * stepCount;
 current->texcoord += step->texcoord * stepCount;
 */
-	virtual void stepForward(void* interpolatedUserDataStart, const void* interpolatedUserDataStep, 
-	                         int stepCount) const = 0;
+	virtual void stepForward(void* interpolatedUserDataStart, 
+                                 const void* interpolatedUserDataStep, 
+                                 int stepCount) const = 0;
 };
 ```  
   
