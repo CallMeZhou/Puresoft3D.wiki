@@ -85,7 +85,11 @@ Vertex_thread()
 I tested several scenes and found out that this work mode does benefits for the ‘big-rectangle’ case, but for some cases it introduces overhead. So I finally added an option argument to the draw-call and let the client programme’s developer make choice. And they can choose by workload analysis as well as by experiment.  
   
   
-[RETURN TO INDEX](https://github.com/CallMeZhou/Puresoft3D/wiki)
+[RETURN TO PIPELINE](https://github.com/CallMeZhou/Puresoft3D/wiki/pipeline)  
+  
+  
+[RETURN TO LETS-SET-OFF](https://github.com/CallMeZhou/Puresoft3D/wiki/letssetoff)  
+[RETURN TO INDEX](https://github.com/CallMeZhou/Puresoft3D/wiki)  
   
   
 *You have reached the last page of this WIKI. Got something to say to me? Free free to write to me at: [chzhoubj@cn.ibm.com](mailto:chzhoubj@cn.ibm.com), or [agedboy@sina.com](agedboy@sina.com)*
