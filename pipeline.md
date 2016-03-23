@@ -12,4 +12,5 @@ I will just analyse some key parts of this software graphics pipeline in this se
   
   
   
+[RETURN TO LETS-SET-OFF](https://github.com/CallMeZhou/Puresoft3D/wiki/letssetoff)  
 [RETURN TO INDEX](https://github.com/CallMeZhou/Puresoft3D/wiki)
