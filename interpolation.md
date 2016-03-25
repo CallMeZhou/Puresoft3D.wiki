@@ -3,6 +3,7 @@ Interpolation includes two major points: fundamental interpolation method, and p
 ###THE FUNDAMENTAL METHOD  
 Given a triangle abc, and its inner point p, as the below picture shows.  
 ![](https://bxxlqa.dm2302.livefilestore.com/y3mfuknCS6TySZTYmFHVyOy0f_jskMyyBQ_UQfEe8UJzF-WII_phE8nAPwC3xkl1Y5mGbhqmTc4w8xntaIwENje_UjfB4cAJIkG-aex8Lrtx_z8uMsKtT3VUJXPZidDnl9p8f5vR7uBO6VvciuGQUSBGw/image026.png?download&psid=1)  
+  
 For any one of p’s attributes that can be linearly interpolated from related attribute of a, b, and c, we can define their linear relationship as below.  
 ![](https://bxxlqa.dm2302.livefilestore.com/y3mcXMBi0TMerIn1FbSa-vqJCd9XE2CZY4VJE-U2HoYw5hYv5L1z5Jsa2lvZeDGtP2psculXQFE4Wf8BiRhbxtyH_DyIpMStedLvhnwY9_GDFDpPgJwyviE4uApMNzkNMPWNMfA_eLQV1BzR8YVlvQfKQ/image027.png?download&psid=1)  
 Where P, P_a, P_b, and P_c are interpolate-able attributes of the 4 points. C_a and C_b are contributes of vertex a and b.  
