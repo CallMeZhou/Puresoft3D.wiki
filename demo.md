@@ -1,5 +1,5 @@
 ###A CLOSER LOOK AT THE DEMO  
-![](https://bxxlqa.dm2302.livefilestore.com/y3mcpw2_UIxWeudkVt4r7BBNNUFElStJxG-bR5SNoUQc8NMkERyOitJ0r6VLYk52XZh_ZgdxoEseLDiWvobAbYZdlPVWB-RROIxxuh8w1LK4lwLFWJjQj9QB2JsKxLHb4l8ba91_dF02XbXKWWpdfi9VA/image006.png?download&psid=1)  
+![](https://nb7p7q.dm2302.livefilestore.com/y3mqcrJzqwkkxN0cptwwXK3T33C837Hss-hMzs9l-seJdQQ3IaYhTZrwk_rxqojIOfrJdhdXmnPFa2-HWA0WfES-UGkTGyZnWPp5bolajT7KmZaNOTN0mucGX9EqN0W0_g18Sg-CJ9yLLS8RkvaBWIz6FYGqTaCPU9SyG8a26jEznA?width=455&height=284&cropmode=none)  
 This is the last stop before entering the software pipeline. I will briefly analyse a demonstration programme, through which I am sure that you will understand the APIs easily and quickly.  
   
 The ‘earth’ demo is called ‘test’ in the VS solution. 70% of the code interacting with the APIs is in the ‘main()’ function, so you can start from there. The following sequence tables summaries the main steps about how the demo calls the APIs.  
