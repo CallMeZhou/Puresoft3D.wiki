@@ -1,7 +1,7 @@
 ###THE OVERVIEW DIAGRAM  
 Puresoft3D’s system structure is very straight forward, so system diagram and class diagram do not seem to make much sense for this project. How about a pipeline diagram?  
   
-![](https://bxxlqa.dm2302.livefilestore.com/y3mg6pqOb5hpMgmi1mQsDNnREWMSKdbYbLeLNUqJzp2T4OVnbc5ALeveKJMk5dXQ6di9Q6MMxgUgqWeGSyG3ctr2SN7RNk0dCFCzTukiNm6vazHWw9O1-YN4eV7bxpCJQIS8omA3ekT-w_YZf3SYbBneQ/image005.png?download&psid=1)  
+![](https://bxwoea.dm2302.livefilestore.com/y3mqVKX4FpxkHOolJxjw6CsI0rUm-q6--9rAZkj4moRvKqCocvVVrqVCMghYkQTJb_gUcChWYvLbNR4_YWujcBrn-8XkE3PjaugkiM8TzAFpQ5mtccUjuJssbGR-06PlrX5HRGph2wb49JO_1KiWykZX5zZXW5_pVoBIe1zLZDDGNw?width=843&height=638&cropmode=none)  
   
 This is a very simple graphics pipeline, much simpler than those modern graphics APIs and GPUs, so I will skip those commonsense and only explain something special in this project.  
   
