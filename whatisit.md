@@ -3,8 +3,8 @@ Puresoft3D is a software 3D graphics renderer. It imitates the way modern GPU wo
   
 It runs totally on CPU. Under the help of SSE/SSE2 instructions and multicore processor, it renders 3D scene containing some ten thousands of vertices in frame rate of no lower than 10 ~ 15 f/s. Besides, it can also handle some common and useful 3D graphics effects. For a list of features, take a glance at below screenshots and go through the following features list.  
   
-![](https://bxxlqa.dm2302.livefilestore.com/y3mIOuENxR4EnZXbQT2eIR2U9lsGP0hfLnFk5_5vznBIdh_1R5eHLUMmfGBEElgCeoCP97HKWVBOi9KgOI0gTOfDUDcN3yvtjhWkTO3o1ITyU8yPbjbvgAWHFlIqb8m1Q10IbJdUk1k_TfHy_Lzyht8_A/image002.jpg?download&psid=1)
-![](https://bxxlqa.dm2302.livefilestore.com/y3mYx4RDWskkcMhuy1aQmVoIGa8dcD2jA2RBZ2IlepuFDB2mfKsK8dDgwZVEzA3Ld1RqoH_U10akrQLxB67Ee6bSrhmPGDRvGbLngUE58rfmHsMbZ-FGw8wFFpTmL91XZVs6yWgoIAqT89HGsuxfaJ27A/image004.jpg?download&psid=1)  
+![](https://bxyp7a.dm2302.livefilestore.com/y3mXLNTor1Vo57FcpdnptAd9CVNJiT_WD9HkgxqT2QyaVmXezk7sJwOm9Hlu9tHhDwd7FGasFWhNBytiJRMpja0XPdZCIs6K8Da2ajp9CX0WNDDlEeGPXs1Y56l8ChAxPR_GXzuq58omd-Km3Sxm6g2HYglc7hBKxTe6f_hwjOajlI?width=1024&height=640&cropmode=none)
+![](https://nb7wna.dm2302.livefilestore.com/y3mTjP-3t5FyoqpfqzNsgajLAGo5HpAeiHDD0J91So1eeJ_lJazHHvRzkozjQn6DLuVDOqNzeHFo-wkgQARnZ-4U9ggFxg8xf-dVcDl-7L1fUymjXjyBQVyxl9V1Lc011AEIM07QJ1MEvNt9sUNQXb1xmyLYH7ZkmqnsS9fBlqtktk?width=800&height=600&cropmode=none)  
   
 Here is a list of features that Puresoft3D implements or is able to implement. ‘Being able’ means it can do it as long as certain ‘processor programme’ is designed. Like modern GPU using shaders to do special effects, Puresoft3D does not implement all effects on framework level either, instead, it uses ‘processor programme’ to do the work GPU shader programme does.  
   
