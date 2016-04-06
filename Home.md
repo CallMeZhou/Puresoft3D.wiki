@@ -1,6 +1,5 @@
-#PURESOFT3D
----
-ZHOU (chzhoubj@cn.ibm.com)  
+#PURESOFT3D  
+*<p align="right">ZHOU (chzhoubj@cn.ibm.com)</p>*  
   
   
   
@@ -12,4 +11,10 @@ ZHOU (chzhoubj@cn.ibm.com)
   
   
 ---
-If you prefer to docx rather than github's markdown, you can [download this WIKI in docx here](https://agekbq.dm2302.livefilestore.com/y3mNGyEzT1AcHRE2k5-WBIU5Lzw4AWjg0nMnLXsmdELPtqpviEYxGKKVD96wXgk6F9Qr7BFMP_iegJhzvaaf49t-2Y1P5ydXz-hltKyPM22iFg/puresoft3d.docx?download&psid=1).
+If you hate jumping back and forth while reading, you should go there:  
+[http://puresoft3d.co.nf](http://puresoft3d.co.nf)  
+It is a '.doc'-like document page, and the format also looks better.  
+  
+You can also download the original docx here:  
+[download it from my onedrive space](https://agduha.dm2302.livefilestore.com/y3msIwPlSWrSGN6WQRQ9vgzs9TELUOMXHfeWsRhc9-wYooSrPFYmK6ej-Z-3FUxJhRJSOAA16jk6FdiMGBDQ31KZdgbEXkDQ0r-ktYNJRj70zg/puresoft3d.docx?download&psid=1)  
+But I am not sure if the link would never die.
