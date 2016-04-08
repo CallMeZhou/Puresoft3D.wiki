@@ -22,7 +22,7 @@
   
 * 虽然这个项目与GPU无关，但你必须有一颗强劲的**CPU**，它毕竟是计算密集型的程序，所以双核是最低要求。我的机器里有一颗2核4线的i5，画上图中的场景只有7帧。我猜一颗4核8线的i7差不多能达到10到14帧速度，那样应该看起来更好些。  
   
-在VS里打开项目的slo文件后可以看到6个vcproj，其中'**Puresoft3D**'是包含了90%图形管线程序的主模块。 [更多细节请阅读项目WIKI](https://github.com/CallMeZhou/Puresoft3D/wiki).  
+在VS里打开项目的slo文件后可以看到6个vcproj，其中'**Puresoft3D**'是包含了90%图形管线程序的主模块。 [更多细节请阅读项目WIKI](https://github.com/CallMeZhou/Puresoft3D/wiki/Home-in-Chinese).  
   
 另外有两个名为'**test**'和'**test2**'的测试程序vcproj。你可以**设定其中一个为启动项，切换到Release模式，然后按F5去生成slo并跑一下**。你可能注意到上一段中的'90%'了。剩下的10%在测试程序里 —— shaders，你懂的。  
   
