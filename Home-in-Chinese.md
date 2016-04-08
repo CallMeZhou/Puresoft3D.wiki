@@ -3,9 +3,9 @@
   
   
   
-[这是什么项目](https://github.com/CallMeZhou/Puresoft3D/wiki/whatisit)  
-[为什么做这个项目](https://github.com/CallMeZhou/Puresoft3D/wiki/whydoit)  
-[我该从哪里开始](https://github.com/CallMeZhou/Puresoft3D/wiki/wheretostart)  
+[这是什么项目](https://github.com/CallMeZhou/Puresoft3D/wiki/whatisit-in-Chinese)  
+[为什么做这个项目](https://github.com/CallMeZhou/Puresoft3D/wiki/whydoit-in-Chinese)  
+[我该从哪里开始](https://github.com/CallMeZhou/Puresoft3D/wiki/wheretostart-in-Chinese)  
 [我们开始吧](https://github.com/CallMeZhou/Puresoft3D/wiki/letssetoff)  
 [下一步计划](https://github.com/CallMeZhou/Puresoft3D/wiki/whatisnext)  
   
