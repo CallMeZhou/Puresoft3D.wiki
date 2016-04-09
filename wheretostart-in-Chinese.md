@@ -1,5 +1,4 @@
 ##我该从哪里开始  
-If you are interested taking a tour in Puresoft3D, you may want to have a good starting point and an optimised routine for your journey. Well, here they are.  
 如果你想在Puresoft3D里面兜一圈，你需要一个好的起点和优化的行程。我的建议是这样的：  
   
 首先确保你非常熟悉OpenGL 2.0或更高版本的非立即模式API，以及它的GLSL语言。因为Puresoft3D的API是仿照那个设计的，并且做了相应的简化。  

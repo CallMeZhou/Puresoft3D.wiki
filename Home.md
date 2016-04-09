@@ -8,7 +8,7 @@
 [WHERE TO START](https://github.com/CallMeZhou/Puresoft3D/wiki/wheretostart)  
 [LET'S SET OFF](https://github.com/CallMeZhou/Puresoft3D/wiki/letssetoff)  
 [WHAT IS NEXT](https://github.com/CallMeZhou/Puresoft3D/wiki/whatisnext)  
-  
+**[<中文版进这里>](https://github.com/CallMeZhou/Puresoft3D/wiki/Home-in-Chinese)**  
   
 ---
 If you hate jumping back and forth while reading, you should go there:  
