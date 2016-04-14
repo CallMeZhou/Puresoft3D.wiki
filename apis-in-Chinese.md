@@ -3,18 +3,18 @@ Puresoft3D的API就是10个类，以及它们的共有成员函数。客户程�
   
 下表罗列了所有作为API的类：  
   
-| 分类                 | 类名                               | 作用                                                                                                            |
-|----------------------|------------------------------------|-----------------------------------------------------------------------------------------------------------------|
-| 主模块类             | PuresoftPipeline                   | 主模块类，提供所有与draw-call直接相关的函数。                                                                   |
-| 其他API类            | PuresoftVBO                        | 顶点属性数据buffer类，类似OpenGL的VBO。                                                                         |
-|                      | PuresoftVAO                        | 顶点属性数据buffer类的集合类，类似OpenGL的VAO。                                                                 |
-|                      | PuresoftFBO                        | 二维图像buffer类。主要用于渲染目标，类似于OpenGL的FBO。但在这里纹理对象也借用了这个类。                         |
-|                      | PuresoftVertexProcessor            | 顶点着色器的基类。                                                                                              |
-|                      | PuresoftInterpolationProcessor     | 插值“着色器”的基类。                                                                                            |
-|                      | FragmentProcessorOutput            | 片元着色器程序用于读写渲染目标的适配器类。                                                                      |
-|                      | PuresoftFragmentProcessor          | 片元着色器的基类。                                                                                              |
-|                      | PuresoftDDrawRenderer              | 现成的基于DirectDRAW的位块传送类，用于把渲染目标buffer送到屏幕上。                                              |
-|                      | PuresoftDefaultPictureLoader       | 基于Gdiplus的图片读取辅助类。帮助加载纹理图片。                                                                 |
+| 分类                 | 类名                               | 作用                                                                                  |
+|----------------------|------------------------------------|---------------------------------------------------------------------------------------|
+| 主模块类             | PuresoftPipeline                   | 主模块类，提供所有与draw-call直接相关的函数。                                         |
+| 其他API类            | PuresoftVBO                        | 顶点属性数据buffer类，类似OpenGL的VBO。                                               |
+|                      | PuresoftVAO                        | 顶点属性数据buffer类的集合类，类似OpenGL的VAO。                                       |
+|                      | PuresoftFBO                        | 二维图像buffer类。主要用于渲染目标，类似于OpenGL的FBO。但在这里纹理对象也借用了这个类 |
+|                      | PuresoftVertexProcessor            | 顶点着色器的基类。                                                                    |
+|                      | PuresoftInterpolationProcessor     | 插值“着色器”的基类。                                                                  |
+|                      | FragmentProcessorOutput            | 片元着色器程序用于读写渲染目标的适配器类。                                            |
+|                      | PuresoftFragmentProcessor          | 片元着色器的基类。                                                                    |
+|                      | PuresoftDDrawRenderer              | 现成的基于DirectDRAW的位块传送类，用于把渲染目标buffer送到屏幕上。                    |
+|                      | PuresoftDefaultPictureLoader       | 基于Gdiplus的图片读取辅助类。帮助加载纹理图片。                                       |
   
   
 [返回“我们开始吧”](https://github.com/CallMeZhou/Puresoft3D/wiki/letssetoff-in-Chinese)  

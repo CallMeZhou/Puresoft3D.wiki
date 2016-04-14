@@ -1,6 +1,6 @@
 #仔细看看DEMO  
 ![](https://nb7p7q.dm2302.livefilestore.com/y3mqcrJzqwkkxN0cptwwXK3T33C837Hss-hMzs9l-seJdQQ3IaYhTZrwk_rxqojIOfrJdhdXmnPFa2-HWA0WfES-UGkTGyZnWPp5bolajT7KmZaNOTN0mucGX9EqN0W0_g18Sg-CJ9yLLS8RkvaBWIz6FYGqTaCPU9SyG8a26jEznA?width=455&height=284&cropmode=none)  
-这是我们进入图形管线主模块之前的最后一站。我将简要分析一下DEMO程序，相信能够帮助你快速理解Puresoft3D的API。  
+这是我们进入图形管线主模块**之前**的最后一站。我将简要分析一下DEMO程序，相信能够帮助你快速理解Puresoft3D的API。  
   
 "地球"DEMO是slo里的“test”vcproj。70%与API交互的程序写在“main()”函数里，所以你可以从那里开始看。下面的序列表总结了这个DEMO程序调用API的主要步骤。  
   
