@@ -9,7 +9,7 @@
    我用的是两点式方程 ![](https://3schvq.dm2302.livefilestore.com/y3mwM-fQAyyG8JmopoDfEJPQp6VuY4NvZEkCAz5mGhCkQfMvXgLgU4ofrpgY9N_umQUnTR_3vjhB9ZP5y__IyIFAhO7ERiZi1LO6jrKq17dkvIi4SuH3u2sSFVmad2OaYHXaQv2NgCQjpYzx0n1Q8EyawVXTtx4RvWITkGTuJObEVs?width=213&height=37&cropmode=none)  
 5. 利用上面两个方程，为Y_min和Y_max之间的每一个Y，算出一对X_min和X_max。  
   
-用这种方法，一个输入三角形就转换成了一把扫描线。或者反过来看，把这一把扫描线的Y_min和Y_max之间的部分涂黑，就得到了栅格化的三角形图形。特别的，如果输入的三角形是“站立”的，如下图所示，则可以利用Y_min和Y_max所在的顶点之外的第三个顶点将“站立”三角形裁成两个“坐”三角形，而后用相同方法处理。  
+用这种方法，一个输入三角形就转换成了一把扫描线。或者反过来看，把这一把扫描线的X_min和X_max之间的部分涂黑，就得到了栅格化的三角形图形。特别的，如果输入的三角形是“站立”的，如下图所示，则可以利用Y_min和Y_max顶点之外的第三个顶点将“站立”三角形裁成两个“坐”三角形，而后用相同方法处理。  
   
 ![](https://qqyi6g.dm2302.livefilestore.com/y3m96mocMFUsVKCXwDyuhMO_W18lQKDDGg5gNMnszg_6C9HBwDJkr002EjHA0NjRcgJp-vc4eYpIAMUV789ellJW9tAZ2aVB95BEVzmDWIzawUPq7gFQPVdSYY308VnLJgIaI7TPPcZYULMm2O0i59z0jvzvbXQ1SaV1CyVfdXPVb0?width=414&height=165&cropmode=none)  
   
