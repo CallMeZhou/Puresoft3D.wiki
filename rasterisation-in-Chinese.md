@@ -3,7 +3,7 @@
 ![](https://bxx6sg.dm2302.livefilestore.com/y3mnShabMJwAHpOI_WgTYil6tHWeAfKjnECLshk-F_p2Zwk5H4ubRbm8lVPhok1EYIs3Ou97X8I4H1u5qYXvXM_5vds6KYuflQ3xLqwXVWDSdGERFafX16wEvT1ClyhcRaq8M-MfrLVlf7CTJQoVYWpM_u-0oovKIpD7JDbkVS94TI?width=203&height=183&cropmode=none)
 ![](https://bxxeyq.dm2302.livefilestore.com/y3mrcVKJlrJLFyayr7V0n-bKprwsgy6Q_71W5rEiwzhxJ-hmYzQFd6yWosV8bjCqLT-s46LkHNPCzLrHM3xTSeqk-ueZKGTX926nM5TGjQjSBiM9Ra8yZ55asTL5r-TRx2tpr2tg6mtj3AjTtpp8ax3xorDnXcoBXkrqPDHQnL8IOY?width=203&height=183&cropmode=none)  
 1. 输入三个顶点a，b，和c。  
-2. 将它们的[-1,1]区间的所谓屏幕空间坐标映射到[0, image-width/height)区间的设备坐标。  
+2. 将它们的[-1,1]区间的所谓NDC空间坐标映射到[0, image-width/height)区间的设备坐标。  
 3. 在三个Y坐标里找到Y_min和Y_max。  
 4. 为ab边（见上图）和ac边建立两个直线方程。  
    我用的是两点式方程 ![](https://3schvq.dm2302.livefilestore.com/y3mwM-fQAyyG8JmopoDfEJPQp6VuY4NvZEkCAz5mGhCkQfMvXgLgU4ofrpgY9N_umQUnTR_3vjhB9ZP5y__IyIFAhO7ERiZi1LO6jrKq17dkvIi4SuH3u2sSFVmad2OaYHXaQv2NgCQjpYzx0n1Q8EyawVXTtx4RvWITkGTuJObEVs?width=213&height=37&cropmode=none)  
