@@ -20,26 +20,28 @@ Here is a list of features that Puresoft3D implements or is able to implement. â
 |                      | Cube texture and sampler                                     | yes           |
 |                      | Projection sampler with PCF                                  | yes           |
 |                      | Parallel fragment processing                                 | yes           |
+|                      | Alpha blending                                               | yes           |
+|                      | Post processing support                                      | yes           |
 |                      | Parallel vertex processing ?                                 | no            |
-|                      | Alpha blending ??                                            | no            |
+|                      | Stencil                                                      | planned       |
 |                      | Polygon clipping                                             | planned       |
-|                      | Post processing support                                      | planned       |
 |  Shader abilities    | Real-time Phong lighting                                     | yes           |
 |                      | texture / multi-texture blending                             | yes           |
 |                      | Bump mapping                                                 | yes           |
 |                      | Skybox mapping                                               | yes           |
 |                      | Shadow mapping                                               | yes           |
-|                      | Environment reflection mapping ???                           | no            |
-|                      | Volume shadow ???                                            | no            |
-|                      | Deferred rendering ???                                       | no            |
-|                      | AA (depend on post processing support)                       | planned       |
-|                      | Focus and depth of field (depend on post processing support) | planned       |
-|                      | Bloom (depend on post processing support)                    | planned       |
+|                      | Environment reflection mapping  ??                           | no            |
+|                      | Volume shadow ??                                             | no            |
+|                      | Deferred rendering ??                                        | no            |
+|                      | AA                                                           | planned       |
+|                      | Focus and depth of field                                     | planned       |
+|                      | Bloom                                                        | planned       |
+|                      | plane reflection                                             | planned       |
+|                      | cubemap based environment reflection                         | planned       |
 |  Misc. features      | Complex scene management                                     | planned       |
 |                      | FBX support (probably requires a complicated converter)      | planned       |
 ? *Because I do not have a multi-way XEON system to test it even if I implement it.*  
-?? *Puresoft3Dâ€™s fragment processor can both read and write frame buffer during processing, so actually it can do alpha blending but just a bit more inconvenient. The cloud surface in the left screenshot above is implemented by alpha blending.*  
-??? *Not quite feasible on CPU as the throughput of the main memory is too low.*  
+?? *Not quite feasible on CPU as the throughput of the main memory is too low.*  
   
   
 [RETURN TO INDEX](https://github.com/CallMeZhou/Puresoft3D/wiki)
