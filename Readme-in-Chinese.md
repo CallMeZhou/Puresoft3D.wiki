@@ -17,7 +17,7 @@
 ##概述  
   
 *探索显卡背后的世界*  
-![](https://bxxlqa.dm2302.livefilestore.com/y3m9w97zmAdChGrzRZPtOdz7YXEUIkwwLdpXN_gFoF3-hP3hacy1jdfkO2Bb2jo92Y2MSMlXYfCCabIT0jUojsOfjBRmPBJvP02Ig8c1vFM6OM6-x50TDDJD0mKers4VWmtN5UBNJEKNATXdCI6XdwfXg/1458875749356.jpg?download&psid=1)  
+![](https://pic1.zhimg.com/479bf2d12f62870300862bf7b4544976_r.jpg)  
 这是一个软件图形渲染管线项目，它旨在:  
 * *满足个人兴趣；*  
 * *辅助初学者自学。*  
