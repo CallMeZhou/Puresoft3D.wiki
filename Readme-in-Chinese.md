@@ -48,4 +48,4 @@
   
 ##想说点啥？  
   
-如果发信到[我的工作邮箱](mailto:chzhoubj@cn.ibm.com)那么我每早都会看到邮件。 同时[我的个人邮箱](mailto:agedboy@sina.com)也在盼着你的来信，不过我每周只会查阅一到两次。
+[我的个人邮箱](mailto:agedboy@sina.com)盼着你的来信，不过我每周只会查阅一到两次。
