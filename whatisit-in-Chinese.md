@@ -3,8 +3,8 @@ Puresoft3D是一个软件3D渲染程序。它模仿现代GPU的方式工作，�
   
 该项目完全在CPU上运行。在SSE和SSE2指令集的帮助下，能以10到15帧每秒的速度渲染由约10K顶点组成的场景，并且也能支持一些常见的3D图形效果。下面的截图和表格展示和罗列了该项目的特性。  
   
-![](https://bxyp7a.dm2302.livefilestore.com/y3mXLNTor1Vo57FcpdnptAd9CVNJiT_WD9HkgxqT2QyaVmXezk7sJwOm9Hlu9tHhDwd7FGasFWhNBytiJRMpja0XPdZCIs6K8Da2ajp9CX0WNDDlEeGPXs1Y56l8ChAxPR_GXzuq58omd-Km3Sxm6g2HYglc7hBKxTe6f_hwjOajlI?width=1024&height=640&cropmode=none)
-![](https://nb7wna.dm2302.livefilestore.com/y3mTjP-3t5FyoqpfqzNsgajLAGo5HpAeiHDD0J91So1eeJ_lJazHHvRzkozjQn6DLuVDOqNzeHFo-wkgQARnZ-4U9ggFxg8xf-dVcDl-7L1fUymjXjyBQVyxl9V1Lc011AEIM07QJ1MEvNt9sUNQXb1xmyLYH7ZkmqnsS9fBlqtktk?width=800&height=600&cropmode=none)  
+![](https://pic3.zhimg.com/52ffccac0ea5accbe2d1cacde9d9121c_r.jpg)
+![](https://pic4.zhimg.com/80/678791b1b6313f515c8de8746bf65b4c_hd.jpg)  
   
 下面是该项目的特性列表，包括已实现的和可以实现的。  
   
