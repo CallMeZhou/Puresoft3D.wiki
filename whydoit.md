@@ -1,5 +1,5 @@
-##WHY DO IT  
-It is obviously not a project of commercial intension. I do it neither for money, nor for real life problems, as we have powerful GPUs and we all can afford them. But just like what Fletcher said in Whiplash, “do not worry about what the other guys are thinking, you are here for a reason, have fun.” I build this project due to personal interest about 3D graphics technologies.  
+## WHY DO IT  
+It is obviously not a project of commercial intention. I do it neither for money, nor for real life problems, as we have powerful GPUs and we all can afford them. But just like what Fletcher said in Whiplash, “...you are here for a reason, have fun.” I build this project due to personal interest about 3D graphics technologies.  
   
 Actually, besides having fun, I really learned numerous things about computer graphics, some of which is tough and mathematics intensive. I also experienced several advanced programming technologies, including but not limited to parallel computing and SIMD instructions. Playing with them is painful and amazing.  
   
